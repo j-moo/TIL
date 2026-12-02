@@ -202,7 +202,7 @@ python -X utf8 -m doctest -v IoT/02_11_21_BLE_Reconnection_and_State_Recovery/11
 
 ### 5.2 이전·다음 학습과의 연결
 
-[앞 노트](../01_11_19_BLE_GATT_and_Sensor_Data/11_19_BLE_GATT_and_Sensor_Data.md)의 바이트 해석은 그대로 두고, 결과를 화면에 반영할 조건을 이번에 추가했다. 다음 학습 후보는 **센서 측정 순번과 재부팅 경계**다. 앱에 도착한 순서가 아니라 센서가 만든 순서로 두 값을 비교하는 문제로 이어진다.
+[앞 노트](../01_11_19_BLE_GATT_and_Sensor_Data/11_19_BLE_GATT_and_Sensor_Data.md)의 바이트 해석은 그대로 두고, 결과를 화면에 반영할 조건을 이번에 추가했다. [센서 측정 순번과 재부팅 경계](../03_12_02_Sensor_Sequence_Numbers_and_Boot_Boundaries/12_02_Sensor_Sequence_Numbers_and_Boot_Boundaries.md)에서는 앱에 도착한 순서가 아니라 센서가 만든 순서로 두 값을 비교한다.
 
 ### 5.3 더 파볼 만한 주제
 
