@@ -178,7 +178,7 @@ python -X utf8 -m doctest -v IoT/03_12_02_Sensor_Sequence_Numbers_and_Boot_Bound
 
 ### 5.2 이전·다음 학습과의 연결
 
-[앞 노트](../02_11_21_BLE_Reconnection_and_State_Recovery/11_21_BLE_Reconnection_and_State_Recovery.md)의 연결 세대 검사에 측정 순서 비교를 더했다. 다음 후보는 **센서 측정 누락과 제한된 이력 복구**다. 화면의 최신값을 복구하는 일과 빠진 측정을 채우는 일이 어떻게 다른지 살펴본다.
+[앞 노트](../02_11_21_BLE_Reconnection_and_State_Recovery/11_21_BLE_Reconnection_and_State_Recovery.md)의 연결 세대 검사에 측정 순서 비교를 더했다. 다음 노트인 [센서 측정 누락과 제한된 이력 복구](../04_12_30_Sensor_Gaps_and_Bounded_History_Recovery/12_30_Sensor_Gaps_and_Bounded_History_Recovery.md)에서는 화면의 최신값을 복구하는 일과 빠진 측정을 채우는 일이 어떻게 다른지 살펴본다.
 
 ### 5.3 더 파볼 만한 주제
 
